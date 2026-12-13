@@ -16,3 +16,6 @@ Lunch: Take a little time for lunch. What makes your ideal midday break?
 Time a full trial pack before accepting orders. Record design, copy, revisions and admin minutes. At €19, 60 minutes yields €19 gross per hour before fees and taxes; 120 minutes yields €9.50. Prices remain provisional.
 ## Launch gates
 Adult-supervised operator and approved business contact, brand clearance, legal and payment eligibility, private customer storage, verified browser journey. No orders yet.
+
+## Human timing record
+Follow the [commercial assessment](COMMERCIAL.md#decision-when-human-evidence-arrives) for each existing pack. Trial, Essential and Monthly all await human evidence. Keep private briefs outside this repository. Record only anonymised aggregate minutes, quality results and the decision here when available.
