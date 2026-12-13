@@ -28,3 +28,6 @@ Browser connector unavailable outside originating browser context. Added skip li
 
 ## Owner approval checkpoint
 Owner reports adult-supervisor review agreed. Daily read-only monitoring activated; marketing drafts approved, not sending. Contact supplied privately and deliberately excluded from public files. Orders and payments remain disabled. Next: verify current deployment and browser interactions; establish dedicated adult-supervised public contact and confirm trading eligibility before enabling enquiries.
+
+## Prelaunch checkpoint
+Added SVG/privacy regression tests, Playwright desktop/mobile tests and CI workflow, launch review and sales kit. Browser workflow tests local served build, not live deployment. Next verify CI, fix failures, then run against live preview. Adult-managed contact, legal and payment review remain gates. No outreach, orders or spend. Existing scheduled monitoring not independently inspected this turn.
