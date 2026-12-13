@@ -19,3 +19,6 @@ Initial Pages deployment 49137832589 succeeded. CI workflow committed and first 
 
 ## Sprint checkpoint
 Three CI runs passed; latest prior deployment 49138188982 succeeded. Added three original downloadable 1080-square SVG concept illustrations and integrated them into portfolio. SVG is not yet a tested PNG deliverable. Next verify latest CI and deployment, render and inspect artwork, test browser journey. No sales or external outreach; €0 spend. Adult-supervised trading and contact arrangements still required.
+
+## Latest checkpoint
+Portfolio deployment 49138515139 and CI 49138516358 succeeded. Local trial demo ZIP assembled from three existing verified 1080x1080 PNGs, captions and readme; archive integrity passed. These PNGs are separate from the deployed SVG concepts. No orders or payments. Next: browser interaction verification, then confirm adult-supervised business contact and eligible payment arrangements. Daily read-only monitoring is supported via scheduled tasks, not activated.
