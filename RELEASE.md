@@ -25,3 +25,6 @@ Portfolio deployment 49138515139 and CI 49138516358 succeeded. Local trial demo 
 
 ## Current checkpoint
 Browser connector unavailable outside originating browser context. Added skip link, mobile touch sizing, privacy copy and temporary noindex. Marketing drafts committed, not sent. Irish registration and adult payment representation researched; verify current requirements with adult supervisor. No spend, sales or leads. Next: verify latest CI and deployment; run browser interaction tests from connected desktop browser; obtain approved business-only contact and adult review before enabling enquiries. Scheduled read-only monitoring available but not activated.
+
+## Owner approval checkpoint
+Owner reports adult-supervisor review agreed. Daily read-only monitoring activated; marketing drafts approved, not sending. Contact supplied privately and deliberately excluded from public files. Orders and payments remain disabled. Next: verify current deployment and browser interactions; establish dedicated adult-supervised public contact and confirm trading eligibility before enabling enquiries.
