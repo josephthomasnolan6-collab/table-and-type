@@ -22,3 +22,6 @@ Three CI runs passed; latest prior deployment 49138188982 succeeded. Added three
 
 ## Latest checkpoint
 Portfolio deployment 49138515139 and CI 49138516358 succeeded. Local trial demo ZIP assembled from three existing verified 1080x1080 PNGs, captions and readme; archive integrity passed. These PNGs are separate from the deployed SVG concepts. No orders or payments. Next: browser interaction verification, then confirm adult-supervised business contact and eligible payment arrangements. Daily read-only monitoring is supported via scheduled tasks, not activated.
+
+## Current checkpoint
+Browser connector unavailable outside originating browser context. Added skip link, mobile touch sizing, privacy copy and temporary noindex. Marketing drafts committed, not sent. Irish registration and adult payment representation researched; verify current requirements with adult supervisor. No spend, sales or leads. Next: verify latest CI and deployment; run browser interaction tests from connected desktop browser; obtain approved business-only contact and adult review before enabling enquiries. Scheduled read-only monitoring available but not activated.
