@@ -16,3 +16,6 @@ Spend €0; verified revenue €0; verified customers 0. No outreach sent.
 
 ## Continuation checkpoint — 13 December 2026
 Initial Pages deployment 49137832589 succeeded. CI workflow committed and first run 49138156853 started; check its conclusion next. Fulfilment standard committed. Verify live browser and complete a timed sample pack. Adult-supervised operator, contact, legal and payment arrangements remain gates. No customer data or outreach. GitHub connected; direct Copilot/Codex delegation not available. No ongoing automation approved.
+
+## Sprint checkpoint
+Three CI runs passed; latest prior deployment 49138188982 succeeded. Added three original downloadable 1080-square SVG concept illustrations and integrated them into portfolio. SVG is not yet a tested PNG deliverable. Next verify latest CI and deployment, render and inspect artwork, test browser journey. No sales or external outreach; €0 spend. Adult-supervised trading and contact arrangements still required.
