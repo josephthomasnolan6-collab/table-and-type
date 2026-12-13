@@ -13,3 +13,6 @@ Trial €19 / 3 graphics and captions; Essential €49 / 8 plus calendar; Monthl
 
 ## Metrics
 Spend €0; verified revenue €0; verified customers 0. No outreach sent.
+
+## Continuation checkpoint — 13 December 2026
+Initial Pages deployment 49137832589 succeeded. CI workflow committed and first run 49138156853 started; check its conclusion next. Fulfilment standard committed. Verify live browser and complete a timed sample pack. Adult-supervised operator, contact, legal and payment arrangements remain gates. No customer data or outreach. GitHub connected; direct Copilot/Codex delegation not available. No ongoing automation approved.
